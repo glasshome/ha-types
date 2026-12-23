@@ -55,6 +55,10 @@ export type * from "./services";
 // ============================================
 export type { ServiceCall, ServiceName, Services } from "./services";
 // ============================================
+// WEATHER FORECAST TYPES
+// ============================================
+export type { HassForecast } from "./weather";
+// ============================================
 // WEBSOCKET API TYPES
 // ============================================
 export type * from "./websocket";
